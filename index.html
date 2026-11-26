@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anindita’s Cakes and Bakes | Custom cakes in Tezpur</title>
+<meta name="description" content="Custom cakes, brownies, cheesecake jars and gift bouquets in Mahabhairab, Tezpur. Design your cake and send the order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Young+Serif&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#fbf6fa; --ink:#2b1630; --muted:#6b5870; --berry:#b0215a; --berry-d:#8a1746;
+  --blush:#f5d7e4; --pista:#d3e6b8; --line:#e6d6e2; --white:#fff;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#1d1021; --ink:#f7ecf3; --muted:#c3aec9; --berry:#f06aa0; --berry-d:#ff8fb9; --blush:#3a1d3f; --pista:#2f3d22; --line:#40264a; --white:#2a1630; }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.15;margin:0 0 .6em}
+h1{font-size:clamp(2.2rem,6vw,3.8rem)} h2{font-size:clamp(1.7rem,4vw,2.4rem)} h3{font-size:1.2rem}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--berry)}
+:focus-visible{outline:3px solid var(--berry);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 20px;max-width:1080px;margin:0 auto}
+.brand{font-family:"Young Serif",serif;font-size:1.15rem;color:var(--ink);text-decoration:none}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav ul a{color:var(--ink);text-decoration:none;font-weight:500}
+nav ul a:hover{color:var(--berry)}
+.btn{display:inline-block;background:var(--berry);color:#fff;border:0;border-radius:999px;padding:13px 26px;font:700 1rem "DM Sans",sans-serif;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--berry-d)}
+.btn.ghost{background:transparent;color:var(--berry);border:2px solid var(--berry)}
+.hero{display:grid;gap:40px;grid-template-columns:1.05fr .95fr;align-items:center}
+.hero p.lead{font-size:1.15rem;color:var(--muted)}
+.builder{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:24px}
+.builder h2{font-size:1.4rem}
+.preview{height:210px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;margin-bottom:18px;background:var(--blush);border-radius:16px;padding-bottom:22px}
+.tier{border-radius:10px;transition:width .3s,background .3s;height:42px;position:relative}
+.tier.top{height:34px;margin-bottom:-2px;display:flex;align-items:center;justify-content:center;font:700 .72rem "DM Sans";color:#fff;text-align:center;overflow:hidden;padding:0 6px}
+.plate{width:78%;max-width:300px;height:8px;border-radius:8px;background:var(--ink);opacity:.2;margin-top:4px}
+label{display:block;font-weight:700;margin:12px 0 4px;font-size:.92rem}
+select,input,textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:inherit}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.note{font-size:.85rem;color:var(--muted);margin-top:10px}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.facts{background:var(--pista);border-radius:20px;padding:24px;color:#21301a}
+@media (prefers-color-scheme: dark){.facts{color:#e6f1d6}}
+.facts ul{margin:0;padding-left:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card .tag{display:inline-block;background:var(--blush);color:var(--berry-d);border-radius:999px;padding:2px 12px;font-size:.8rem;font-weight:700;margin-bottom:10px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-top:20px}
+.ph{aspect-ratio:1;border:2px dashed var(--line);border-radius:14px;display:grid;place-items:center;text-align:center;font-size:.85rem;color:var(--muted);padding:10px}
+.ph img{width:100%;height:100%;object-fit:cover;border-radius:12px}
+blockquote{margin:0;background:var(--white);border-left:5px solid var(--berry);border-radius:12px;padding:16px 20px}
+blockquote footer{font-size:.85rem;color:var(--muted);margin-top:6px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:6px 0;border-bottom:1px solid var(--line)}
+footer.site{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:.9rem}
+@media (max-width:760px){
+  .hero,.about,.contact{grid-template-columns:1fr}
+  section{padding:44px 0}
+  nav ul{gap:12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <nav aria-label="Main">
+    <a class="brand" href="#home">Anindita’s Cakes and Bakes</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#products">Cakes and treats</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section id="home">
+  <div class="wrap hero">
+    <div>
+      <h1>Send us the picture. We’ll bake the cake.</h1>
+      <p class="lead">Custom birthday and celebration cakes, brownies, cheesecake jars and gift bouquets from Mahabhairab, Tezpur. Share a reference photo and we match it, down to the details.</p>
+      <p><a class="btn" href="#order">Design your cake</a> &nbsp; <a class="btn ghost" href="#products">See the menu</a></p>
+    </div>
+
+    <form class="builder" id="order" aria-labelledby="ob">
+      <h2 id="ob">Design your cake</h2>
+      <div class="preview" aria-hidden="true">
+        <div class="tier top" id="t-top"></div>
+        <div class="tier" id="t-mid"></div>
+        <div class="plate"></div>
+      </div>
+      <div class="row">
+        <div><label for="flavour">Flavour</label>
+          <select id="flavour">
+            <option value="chocolate truffle">Chocolate truffle</option>
+            <option value="espresso delight">Espresso delight</option>
+            <option value="choco mocha">Choco mocha</option>
+            <option value="gluten-free ragi and jaggery">Ragi and jaggery (gluten-free)</option>
+          </select></div>
+        <div><label for="size">Size</label>
+          <select id="size">
+            <option value="half kg">Half kg</option>
+            <option value="1 kg">1 kg</option>
+            <option value="2 kg">2 kg</option>
+          </select></div>
+      </div>
+      <label for="msg">Message on the cake</label>
+      <input id="msg" maxlength="24" placeholder="Happy Birthday, Riya">
+      <div class="row">
+        <div><label for="name">Your name</label><input id="name" autocomplete="name" placeholder="Your name"></div>
+        <div><label for="date">Needed on</label><input id="date" type="date"></div>
+      </div>
+      <p style="margin-top:16px"><button class="btn" type="submit">Send order on WhatsApp</button></p>
+      <p class="note" id="status" role="status">This opens WhatsApp with your order filled in. Share a reference photo in the chat. Prices are confirmed by the baker.</p>
+    </form>
+  </div>
+</section>
+
+<section id="about" style="background:var(--blush)">
+  <div class="wrap about">
+    <div>
+      <h2>A local home-style bakery in Tezpur</h2>
+      <p>Anindita’s Cakes and Bakes makes cakes to order for birthdays, anniversaries and surprises. Customers often send a Pinterest or Instagram reference, and the cake arrives looking just like it.</p>
+      <p>The menu also includes lighter options, such as a gluten-free ragi and jaggery cake, for families who want something wholesome that still feels like a celebration.</p>
+    </div>
+    <div class="facts">
+      <h3>Good to know</h3>
+      <ul>
+        <li>Open every day, 8:00 AM to 9:30 PM</li>
+        <li>Custom designs from your reference photo</li>
+        <li>Cakes, brownies, cheesecake jars, chocolates and bouquets</li>
+        <li>Located in Mahabhairab, Tezpur, Assam 784001</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="products">
+  <div class="wrap">
+    <h2>Cakes and treats</h2>
+    <div class="grid">
+      <article class="card"><span class="tag">Made to order</span><h3>Custom cakes</h3><p>Pick a flavour, size and theme. Send a reference and we plan the design with you.</p></article>
+      <article class="card"><span class="tag">Wholesome</span><h3>Gluten-free ragi and jaggery cake</h3><p>A lighter cake with balanced sweetness, suitable for all ages.</p></article>
+      <article class="card"><span class="tag">Chocolate</span><h3>Truffle and mocha cakes</h3><p>Rich chocolate truffle, espresso delight and choco mocha, with even frosting and not too sweet.</p></article>
+      <article class="card"><span class="tag">Small treats</span><h3>Brownies and cheesecake jars</h3><p>Single-serve desserts that are easy to gift or share.</p></article>
+      <article class="card"><span class="tag">Gifting</span><h3>Bouquets and chocolates</h3><p>Pair a cake with a bouquet or chocolates for a complete surprise.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" style="background:var(--blush)">
+  <div class="wrap">
+    <h2>Gallery</h2>
+    <p>Photos of the bakery’s own cakes go here. Save each photo in an <code>images</code> folder and replace the boxes below.</p>
+    <div class="gallery" id="gal">
+      <div class="ph">Add cake photo 1</div><div class="ph">Add cake photo 2</div>
+      <div class="ph">Add cake photo 3</div><div class="ph">Add cake photo 4</div>
+    </div>
+    <h3 style="margin-top:36px">What customers say</h3>
+    <div class="grid">
+      <blockquote>The cake looked exactly like the reference I sent, and it tasted just as good.<footer>Customer, Google review</footer></blockquote>
+      <blockquote>Perfect frosting, not too sweet, and a design that matched every detail I asked for.<footer>Customer, Google review</footer></blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap contact">
+    <div>
+      <h2>Visit or order</h2>
+      <p><strong>Address:</strong> Mahabhairab, Tezpur, Assam 784001</p>
+      <p><strong>Phone / WhatsApp:</strong> <a href="tel:+918486758179">+91 84867 58179</a></p>
+      <p><strong>Instagram:</strong> <a href="https://www.instagram.com/aninditas_cakes_and_bakes" target="_blank" rel="noopener">@aninditas_cakes_and_bakes</a></p>
+      <p><a class="btn" href="#order">Design your cake</a></p>
+    </div>
+    <div>
+      <h3>Opening hours</h3>
+      <table class="hours">
+        <tr><td>Monday to Sunday</td><td>8:00 AM to 9:30 PM</td></tr>
+      </table>
+      <p class="note">Custom cakes need advance notice. Message early for festivals and weekends.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site"><div class="wrap">© 2026 Anindita’s Cakes and Bakes, Tezpur. Website built as a student project.</div></footer>
+
+<script>
+(function(){
+  var PHONE = "918486758179"; // WhatsApp number, confirm with the owner
+  var colors = {"chocolate truffle":"#4a2a1d","espresso delight":"#6f4a35","choco mocha":"#5a3a2e","gluten-free ragi and jaggery":"#8a6a3d"};
+  var widths = {"half kg":150,"1 kg":200,"2 kg":250};
+  var f=document.getElementById("flavour"), s=document.getElementById("size"), m=document.getElementById("msg");
+  var top=document.getElementById("t-top"), mid=document.getElementById("t-mid");
+  function draw(){
+    var c=colors[f.value], w=widths[s.value];
+    top.style.background=c; mid.style.background=c; mid.style.filter="brightness(.85)";
+    top.style.width=(w-30)+"px"; mid.style.width=w+"px";
+    top.textContent=m.value;
+  }
+  [f,s,m].forEach(function(e){e.addEventListener("input",draw)});
+  draw();
+  document.getElementById("order").addEventListener("submit",function(e){
+    e.preventDefault();
+    var st=document.getElementById("status");
+    var name=document.getElementById("name").value.trim();
+    if(!name){st.textContent="Please enter your name so the baker knows who to reply to.";document.getElementById("name").focus();return;}
+    var d=document.getElementById("date").value;
+    var text="Hi! I would like to order a cake.\nName: "+name+"\nFlavour: "+f.value+"\nSize: "+s.value+
+      "\nMessage on cake: "+(m.value||"none")+"\nNeeded on: "+(d||"not decided");
+    window.open("https://wa.me/"+PHONE+"?text="+encodeURIComponent(text),"_blank","noopener");
+    st.textContent="WhatsApp opened with your order. Attach a reference photo and send.";
+  });
+})();
+</script>
+</body>
+</html>
